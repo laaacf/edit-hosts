@@ -17,6 +17,9 @@
 
 ## 🖼️ 截图
 
+![Edit Hosts 界面截图](https://laaa.site/upload/%E6%88%AA%E5%B1%8F2026-01-02%20%E4%B8%8B%E5%8D%886.50.21.png)
+
+**主要功能展示：**
 - 现代化仪表板界面
 - 侧边栏导航
 - 实时 hosts 文件编辑器
@@ -200,7 +203,9 @@ MIT License
 
 ## 👨‍💻 作者
 
-Your Name
+**liubin**
+
+- GitHub: [laaacf](https://github.com/laaacf)
 
 ## 🙏 致谢
 

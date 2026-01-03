@@ -1,0 +1,35 @@
+# Python虚拟环境
+venv/
+env/
+ENV/
+__pycache__/
+
+# Flask实例文件夹（可能包含数据库）
+instance/*.db
+instance/*.sqlite
+instance/*.sqlite3
+
+# macOS系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE配置文件
+.vscode/
+.idea/
+
+# 环境变量文件（包含敏感信息）
+.env
+
+# 打包文件
+*.tar.gz
+*.zip
+
+# Python缓存
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 日志文件
+*.log
